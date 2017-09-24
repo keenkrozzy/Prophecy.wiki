@@ -14,4 +14,4 @@ A Rimworld Mod
 - [[https://www.gimp.org/][Gimp]]
 - [[https://www.google.com/drive/][Google Drive]]
 - [[https://github.com/][GitHub]]
-/Apache License 2.0 ([[Prophecy/LICENSE .txt][with exception]])/
+/Apache License 2.0 ([[https://github.com/keenkrozzy/Prophecy/blob/master/LICENSE%20.txt][with exception]])/
