@@ -1,0 +1,17 @@
+[[https://raw.githubusercontent.com/keenkrozzy/Prophecy/master/GitHub_Resources/Preview.png]]
+* Prophecy
+A Rimworld Mod
+
+** Features
+- New Game Menu
+
+*** Acknowledgements
+- Spdskatr, Why_is_that, Erdelf, Xen, and Mehni from the #rimworld-mod-development channel on the Rimworld Discord.
+- Harmony
+- Visual Studio Community Edition
+- Notepad++
+- ILSpy
+- Gimp
+- Google Drive
+- GitHub
+/MIT License/
