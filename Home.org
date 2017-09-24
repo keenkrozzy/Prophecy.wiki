@@ -7,11 +7,11 @@ A Rimworld Mod
 
 *** Acknowledgements
 - Spdskatr, Why_is_that, Erdelf, Xen, and Mehni from the #rimworld-mod-development channel on the [[https://discord.gg/rimworld][Rimworld Discord]].
-- Harmony
-- Visual Studio Community Edition
-- Notepad++
-- ILSpy
-- Gimp
-- Google Drive
-- GitHub
-/MIT License/
+- [[https://github.com/pardeike/Harmony/wiki][Harmony]]
+- [[https://www.visualstudio.com/][Visual Studio Community Edition]]
+- [[https://notepad-plus-plus.org/][Notepad++]]
+- [[https://github.com/Zhentar/ILSpy/releases][ILSpy]]
+- [[https://www.gimp.org/][Gimp]]
+- [[https://www.google.com/drive/][Google Drive]]
+- [[https://github.com/][GitHub]]
+/Apache License 2.0 ([[Prophecy/LICENSE .txt][with exception]])/
