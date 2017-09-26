@@ -1,5 +1,3 @@
-* New Colony Menu
-
 ** Create world
 This screen remains the same for the time being.
 
