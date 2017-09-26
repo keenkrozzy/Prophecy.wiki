@@ -3,7 +3,7 @@
 A Rimworld Mod
 
 ** Features
-- New Colony Menu
+- [[https://github.com/keenkrozzy/Prophecy/wiki/New-Colony-Menu][New Colony Menu]]
 
 *** Acknowledgements
 - Spdskatr, Why_is_that, Erdelf, Xen, and Mehni from the #rimworld-mod-development channel on the [[https://discord.gg/rimworld][Rimworld Discord]].
