@@ -1,0 +1,25 @@
+* New Colony Menu
+
+** Create world
+This screen remains the same for the time being.
+
+** Select Landing Site
+This screen remains the same for the time being.
+
+** Create characters
+You given three character "cards" and one item "card". A card's point cost is displayed at the top-right of the card. On the left of the screen is the Total Points available for Pawns and Items. 
+
+- The biome of the landing site affects the items available and their prices.
+- Each item equipped will increase the cost of that item (supply & demand).
+- The characters age affects the price of skill points. Older characters can afford more.
+- Each skill has increasing returns on the cost (per character).
+- Each character has increasing returns when selecting passions.
+
+[[https://raw.githubusercontent.com/keenkrozzy/Prophecy/master/GitHub_Resources/Character_Card.JPG]]
+
+** Parts removed
+These parts of the New Colony process have been removed. 
+- Choose scenario
+- Scenario editor
+- Choose AI Storyteller
+- Difficulty Selector
