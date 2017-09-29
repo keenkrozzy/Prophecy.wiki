@@ -2,6 +2,8 @@
 * Prophecy
 A Rimworld Mod
 
+[[https://github.com/keenkrozzy/Prophecy/releases][Download the latest release here]]
+
 ** Features
 - [[https://github.com/keenkrozzy/Prophecy/wiki/New-Colony-Menu][New Colony Menu]]
 
